@@ -160,91 +160,16 @@ df['Total_Fulfillment_Time'] = (df['DeliveryDate'] - df['ProcurementDate']).dt.d
 df[['Procurement_to_Order', 'Order_to_Dispatch', 'Dispatch_to_Delivery', 'Total_Fulfillment_Time']].describe()
 ```
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Procurement_to_Order</th>
-      <th>Order_to_Dispatch</th>
-      <th>Dispatch_to_Delivery</th>
-      <th>Total_Fulfillment_Time</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>count</th>
-      <td>7991.000000</td>
-      <td>7991.000000</td>
-      <td>7991.000000</td>
-      <td>7991.000000</td>
-    </tr>
-    <tr>
-      <th>mean</th>
-      <td>109.243149</td>
-      <td>15.168940</td>
-      <td>5.503942</td>
-      <td>129.916031</td>
-    </tr>
-    <tr>
-      <th>std</th>
-      <td>34.371490</td>
-      <td>7.793951</td>
-      <td>2.855809</td>
-      <td>35.297567</td>
-    </tr>
-    <tr>
-      <th>min</th>
-      <td>31.000000</td>
-      <td>2.000000</td>
-      <td>1.000000</td>
-      <td>40.000000</td>
-    </tr>
-    <tr>
-      <th>25%</th>
-      <td>83.000000</td>
-      <td>8.000000</td>
-      <td>3.000000</td>
-      <td>103.000000</td>
-    </tr>
-    <tr>
-      <th>50%</th>
-      <td>108.000000</td>
-      <td>15.000000</td>
-      <td>5.000000</td>
-      <td>129.000000</td>
-    </tr>
-    <tr>
-      <th>75%</th>
-      <td>135.000000</td>
-      <td>22.000000</td>
-      <td>8.000000</td>
-      <td>156.000000</td>
-    </tr>
-    <tr>
-      <th>max</th>
-      <td>189.000000</td>
-      <td>28.000000</td>
-      <td>10.000000</td>
-      <td>219.000000</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
+|       | Procurement_to_Order | Order_to_Dispatch | Dispatch_to_Delivery | Total_Fulfillment_Time |
+|-------|---------------------:|------------------:|---------------------:|----------------------:|
+| count |          7991.000000 |       7991.000000 |          7991.000000 |           7991.000000 |
+| mean  |           109.243149 |         15.168940 |             5.503942 |            129.916031 |
+| std   |            34.371490 |          7.793951 |             2.855809 |             35.297567 |
+| min   |            31.000000 |          2.000000 |             1.000000 |             40.000000 |
+| 25%   |            83.000000 |          8.000000 |             3.000000 |            103.000000 |
+| 50%   |           108.000000 |         15.000000 |             5.000000 |            129.000000 |
+| 75%   |           135.000000 |         22.000000 |             8.000000 |            156.000000 |
+| max   |           189.000000 |         28.000000 |            10.000000 |            219.000000 |
 
 
 ### 📋 3.4 Summary & Key Takeaway
@@ -337,94 +262,16 @@ df[['Revenue', 'ProductionCost', 'GrossProfit', 'GrossMarginPercent']].describe(
 
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Revenue</th>
-      <th>ProductionCost</th>
-      <th>GrossProfit</th>
-      <th>GrossMarginPercent</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>count</th>
-      <td>7991.000000</td>
-      <td>7991.000000</td>
-      <td>7991.000000</td>
-      <td>7991.000000</td>
-    </tr>
-    <tr>
-      <th>mean</th>
-      <td>10348.232587</td>
-      <td>6484.551694</td>
-      <td>3863.680892</td>
-      <td>37.369416</td>
-    </tr>
-    <tr>
-      <th>std</th>
-      <td>10021.420331</td>
-      <td>6556.445655</td>
-      <td>4196.856592</td>
-      <td>13.225177</td>
-    </tr>
-    <tr>
-      <th>min</th>
-      <td>167.500000</td>
-      <td>73.700000</td>
-      <td>25.125000</td>
-      <td>15.000000</td>
-    </tr>
-    <tr>
-      <th>25%</th>
-      <td>3195.900000</td>
-      <td>1833.924000</td>
-      <td>1013.509000</td>
-      <td>26.000000</td>
-    </tr>
-    <tr>
-      <th>50%</th>
-      <td>6994.800000</td>
-      <td>4205.992000</td>
-      <td>2398.600000</td>
-      <td>37.000000</td>
-    </tr>
-    <tr>
-      <th>75%</th>
-      <td>14780.200000</td>
-      <td>8975.856000</td>
-      <td>5094.144000</td>
-      <td>49.000000</td>
-    </tr>
-    <tr>
-      <th>max</th>
-      <td>52313.600000</td>
-      <td>42308.088000</td>
-      <td>30905.760000</td>
-      <td>60.000000</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
+|       | Revenue      | ProductionCost | GrossProfit   | GrossMarginPercent |
+|-------|-------------:|---------------:|--------------:|-------------------:|
+| count | 7991.000000  | 7991.000000    | 7991.000000   | 7991.000000        |
+| mean  | 10348.232587 | 6484.551694    | 3863.680892   | 37.369416          |
+| std   | 10021.420331 | 6556.445655    | 4196.856592   | 13.225177          |
+| min   | 167.500000   | 73.700000      | 25.125000     | 15.000000          |
+| 25%   | 3195.900000  | 1833.924000    | 1013.509000   | 26.000000          |
+| 50%   | 6994.800000  | 4205.992000    | 2398.600000   | 37.000000          |
+| 75%   | 14780.200000 | 8975.856000    | 5094.144000   | 49.000000          |
+| max   | 52313.600000 | 42308.088000   | 30905.760000  | 60.000000          |
 
 
 #### 📝 Insight:  
@@ -437,8 +284,6 @@ Margins are strong across almost all orders, with no sign of process-wide losses
 Having established that overall margins are healthy, the next question is whether **longer fulfillment times are associated with lower profitability** at the order level.  
 If longer delays lead to reduced gross margin, process improvement is not just about speed, but also about protecting profit.  
 We group orders into fulfillment speed quartiles and compare their average gross margins to test this relationship.
-
-
 
 
 
@@ -468,7 +313,6 @@ plt.show()
 
 ```
 
-
     
 ![png](outputs/output_18_0.png)
     
@@ -497,20 +341,20 @@ product_lags.head(10)  # Show top 10 slowest products
 ```
 
 
+| ProductCode | Average_Fulfillment_Time (days) |
+|-------------|-------------------------------:|
+| 1032        | 139.37                         |
+| 1065        | 137.84                         |
+| 1070        | 137.59                         |
+| 1000        | 136.55                         |
+| 1021        | 136.53                         |
+| 1033        | 136.27                         |
+| 1001        | 135.95                         |
+| 1046        | 135.42                         |
+| 1083        | 135.22                         |
+| 1045        | 135.18                         |
 
-
-    ProductCode
-    1032    139.369863
-    1065    137.844156
-    1070    137.588235
-    1000    136.546667
-    1021    136.528571
-    1033    136.268293
-    1001    135.953125
-    1046    135.416667
-    1083    135.216216
-    1045    135.181818
-    Name: Total_Fulfillment_Time, dtype: float64
+ Name: Total_Fulfillment_Time, dtype: float64
 
 
 
@@ -599,13 +443,14 @@ We calculated the average discount rate for each fulfillment speed group (Fastes
 print(df.groupby('FulfillmentSpeed',observed=False)['DiscountRate'].mean())
 
 ```
+| FulfillmentSpeed | Average_Discount_Rate |
+|------------------|----------------------:|
+| Fastest          | 0.1158                |
+| Fast             | 0.1118                |
+| Slow             | 0.1155                |
+| Slowest          | 0.1145                |
 
-    FulfillmentSpeed
-    Fastest    0.115818
-    Fast       0.111775
-    Slow       0.115454
-    Slowest    0.114521
-    Name: DiscountRate, dtype: float64
+Name: DiscountRate, dtype: float64
     
 
 #### 📝 Insight: 
