@@ -477,12 +477,4 @@ The average discount rate is identical (11%) across all fulfillment speed groups
 4. **Monitor after changes:**  
    Track profitability, order volume, and customer repeat rates as improvements are made to ensure performance gains are sustained and risks are controlled.
 
----
-
-
-
-```python
-
-```
-
 
