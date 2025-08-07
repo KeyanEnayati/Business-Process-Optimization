@@ -1,4 +1,4 @@
-# 📊 Business Process Optimization Using Python & SQLite (2025)
+# 📊 Business Process Optimization Using Python & SQLite
 
 ## 📑 Table of Contents
 
